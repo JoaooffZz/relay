@@ -1,0 +1,31 @@
+name: relay
+description: A reliable, offline-first background job queue for Dart & Flutter with automatic retries, exponential backoff, priority scheduling, and idempotency keys.
+version: 1.0.0
+homepage: https://github.com/JoaooffZz/relay
+repository: https://github.com/JoaooffZz/relay
+issue_tracker: https://github.com/JoaooffZz/relay/issues
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  drift: ^2.18.0
+  sqlite3_flutter_libs: ^0.5.20
+  connectivity_plus: ^7.1.1
+  uuid: ^4.3.3
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  clock: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.18.0
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
