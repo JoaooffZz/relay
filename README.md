@@ -49,7 +49,7 @@ Configure a biblioteca no ponto de entrada do seu aplicativo (`main.dart`):
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:relay_job_queue/relay.dart';
+import 'package:relay_job_queue/relay_job_queue.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

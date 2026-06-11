@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import '../relay.dart';
+import 'package:relay_job_queue/relay_job_queue.dart';
 
 class RelayJobBuilder extends StatefulWidget {
   final String jobId;
@@ -37,7 +37,7 @@ class _RelayJobBuilderState extends State<RelayJobBuilder> {
   void _subscribe() {
     _snapshotSubscription?.cancel();
     _fetchInitialJob();
-    
+
     _snapshotSubscription = Relay.snapshotStream.listen((snapshot) {
       final foundJob = _findJob(snapshot);
       if (mounted) {
