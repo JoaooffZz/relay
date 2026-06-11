@@ -3,8 +3,8 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:drift/native.dart';
 import 'package:clock/clock.dart';
-import 'package:relay/relay.dart';
-import 'package:relay/src/monitor.dart';
+import 'package:relay_job_queue/relay.dart';
+import 'package:relay_job_queue/src/monitor.dart';
 
 class DemoPayload {
   final String message;

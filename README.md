@@ -40,7 +40,7 @@ Adicione `relay` ao seu arquivo `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  relay: ^1.0.0
+  relay_job_queue: ^1.0.0
 ```
 
 ### 2. 🏡 Inicialize o Relay
@@ -49,7 +49,7 @@ Configure a biblioteca no ponto de entrada do seu aplicativo (`main.dart`):
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:relay/relay.dart';
+import 'package:relay_job_queue/relay.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

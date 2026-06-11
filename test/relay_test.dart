@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:relay/relay.dart';
-import 'package:relay/src/monitor.dart';
+import 'package:relay_job_queue/relay.dart';
+import 'package:relay_job_queue/src/monitor.dart';
 
 class TestPayload {
   final String message;

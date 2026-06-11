@@ -1,4 +1,4 @@
-name: relay
+name: relay_job_queue
 description: A reliable, offline-first background job queue for Dart & Flutter with automatic retries, exponential backoff, priority scheduling, and idempotency keys.
 version: 1.0.0
 homepage: https://github.com/JoaooffZz/relay
